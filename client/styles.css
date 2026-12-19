@@ -1534,34 +1534,87 @@ button {
         font-size: 28px
     }
 }
-/* Mobile Admin Button Fix */
+
+/* FINAL MOBILE HEADER FIX */
 @media screen and (max-width: 768px) {
-    .site-header {
-        display: flex !important;
-        flex-wrap: nowrap !important;
-        justify-content: space-between !important;
-        gap: 5px !important;
-        padding: 12px 10px !important;
-    }
 
-    .site-header .brand {
-        font-size: 15px !important;
-        flex-shrink: 0;
-    }
+  .site-header {
+    height: auto !important;
+    min-height: 72px;
+    display: grid !important;
+    grid-template-columns: 32px minmax(0, 1fr) auto !important;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 12px !important;
+  }
 
-    .header-actions {
-        display: flex !important;
-        align-items: center !important;
-        gap: 5px !important;
-        flex-shrink: 0;
-    }
+  .menu-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    grid-column: 1;
+    grid-row: 1;
+    padding: 4px !important;
+  }
 
-    .header-actions .admin-link {
-        display: inline-block !important;
-        visibility: visible !important;
-        opacity: 1 !important;
-        font-size: 10px !important;
-        padding: 5px !important;
-        white-space: nowrap !important;
-    }
+  .site-header > .brand {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    font-size: 16px !important;
+    letter-spacing: .08em !important;
+    white-space: nowrap;
+  }
+
+  .brand span {
+    font-size: 8px !important;
+    letter-spacing: .28em !important;
+  }
+
+  .main-nav {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    padding: 16px;
+    flex-direction: column;
+    gap: 16px;
+    z-index: 30;
+  }
+
+  .main-nav.open {
+    display: flex !important;
+  }
+
+  .header-actions {
+    grid-column: 3;
+    grid-row: 1;
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 3px !important;
+    white-space: nowrap;
+  }
+
+  .header-actions .icon-btn {
+    font-size: 15px !important;
+    padding: 4px !important;
+  }
+
+  .header-actions .bag-btn {
+    font-size: 9px !important;
+    letter-spacing: 0 !important;
+  }
+
+  .header-actions .admin-link {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    font-size: 9px !important;
+    letter-spacing: 0 !important;
+    padding: 4px 3px !important;
+    white-space: nowrap !important;
+  }
 }
