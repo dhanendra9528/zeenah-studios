@@ -1320,8 +1320,14 @@ button {
     }
 
     .admin-link {
-        display: none
-    }
+    display: inline-block;
+    font-size: 9px;
+    letter-spacing: .04em;
+    white-space: nowrap;
+    padding: 6px 7px;
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+}
 
     .icon-btn {
         font-size: 17px;
