@@ -1618,3 +1618,217 @@ button {
     white-space: nowrap !important;
   }
 }
+
+/* =====================================
+   ZEENAH STUDIOS - RESPONSIVE ADMIN PANEL
+===================================== */
+
+.admin-shell {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    width: 100%;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    min-width: 0;
+}
+
+.admin-main {
+    min-width: 0;
+    width: 100%;
+    padding: 30px;
+}
+
+.admin-content,
+#adminContent {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.admin-panel {
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+}
+
+.admin-grid-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.admin-grid-form input,
+.admin-grid-form textarea,
+.admin-grid-form select,
+.admin-form input,
+.admin-form textarea,
+.admin-form select {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.admin-grid-form .wide {
+    grid-column: 1 / -1;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .admin-shell {
+        grid-template-columns: 200px minmax(0, 1fr);
+    }
+
+    .admin-main {
+        padding: 22px 16px;
+    }
+
+    .admin-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+@media (max-width: 640px) {
+    .admin-shell {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 16px;
+        position: relative;
+    }
+
+    .admin-sidebar > .brand {
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+    .admin-nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .admin-nav button {
+        flex: 1 1 auto;
+        min-width: 100px;
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    .admin-main {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 18px 12px;
+    }
+
+    .admin-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .admin-top h1 {
+        font-size: 25px;
+        line-height: 1.2;
+    }
+
+    .admin-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .stat-card {
+        min-width: 0;
+        padding: 14px 10px;
+        box-sizing: border-box;
+    }
+
+    .stat-card strong {
+        font-size: 23px;
+        overflow-wrap: anywhere;
+    }
+
+    .admin-panel {
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 16px;
+        padding: 14px;
+        overflow-x: auto;
+    }
+
+    .admin-table {
+        min-width: 600px;
+    }
+
+    .admin-grid-form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .admin-grid-form .wide {
+        grid-column: 1;
+    }
+
+    .admin-form input,
+    .admin-form textarea,
+    .admin-form select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .admin-row {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .admin-login {
+        width: calc(100% - 32px);
+        max-width: 100%;
+        margin: 30px auto;
+        box-sizing: border-box;
+    }
+
+    .admin-login h1 {
+        font-size: 28px;
+    }
+}
+
+/* SMALL PHONES */
+@media (max-width: 380px) {
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-main {
+        padding: 14px 9px;
+    }
+
+    .admin-sidebar {
+        padding: 12px;
+    }
+
+    .admin-nav button {
+        min-width: 85px;
+        font-size: 11px;
+    }
+}
