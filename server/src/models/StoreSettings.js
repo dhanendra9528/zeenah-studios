@@ -1,0 +1,3 @@
+import mongoose from "mongoose";
+const schema=new mongoose.Schema({key:{type:String,unique:true,default:"main"},instagramUrl:{type:String,default:""},reelUrls:[String],banners:[{title:String,subtitle:String,image:String,link:String,active:{type:Boolean,default:true}}],offers:[{text:String,active:{type:Boolean,default:true}}],ads:[{title:String,description:String,image:String,link:String,active:{type:Boolean,default:true}}],slides:[{eyebrow:String,title:String,subtitle:String,image:String,cta:String,link:String,active:{type:Boolean,default:true}}],whatsappNumber:{type:String,default:""},delivery:{fee:{type:Number,default:0},freeAbove:{type:Number,default:0},serviceablePincodes:[String]}},{timestamps:true});
+export default mongoose.model("StoreSettings",schema);

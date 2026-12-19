@@ -1,0 +1,14 @@
+import { Router } from 'express';
+import multer from 'multer';
+import path from 'path';
+import crypto from 'crypto';
+import { fileURLToPath } from 'url';
+import { protect } from '../middleware/auth.js';
+const router=Router();
+const here=path.dirname(fileURLToPath(import.meta.url));
+const uploadDir=path.resolve(here,'../../uploads');
+const allowed=new Set(['image/jpeg','image/png','image/webp','image/gif']);
+const storage=multer.diskStorage({destination:uploadDir,filename:(_req,file,cb)=>{const ext=({ 'image/jpeg':'.jpg','image/png':'.png','image/webp':'.webp','image/gif':'.gif'})[file.mimetype];cb(null,`${crypto.randomUUID()}${ext}`)}});
+const upload=multer({storage,limits:{fileSize:8*1024*1024,files:8},fileFilter:(_req,file,cb)=>cb(null,allowed.has(file.mimetype))});
+router.post('/',protect,(req,res)=>upload.array('images',8)(req,res,err=>{if(err)return res.status(400).json({message:err.message});if(!req.files?.length)return res.status(400).json({message:'Choose at least one image file'});res.status(201).json({images:req.files.map(f=>`/uploads/${f.filename}`)})}));
+export default router;

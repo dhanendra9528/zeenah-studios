@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="Zeenah Studios — considered pieces for an elevated everyday wardrobe.">
+  <title>Zeenah Studios — Luxury, in every detail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+  <div class="announcement" id="announcement"><span class="announcement-dot"></span>
+    <div class="ticker-track" id="offerTicker">A little luxury, delivered to your door · Discover the new collection
+    </div>
+  </div>
+  <header class="site-header">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <a class="brand" href="#home">ZEENAH <span>STUDIOS</span></a>
+    <nav class="main-nav" id="mainNav"><a href="#home">Home</a><a href="#shop">Shop all</a><a
+        href="#categories">Collections</a><a href="#story">Our story</a></nav>
+    <div class="header-actions"><button class="icon-btn" id="themeToggle" aria-label="Toggle theme">◐</button><button
+        class="icon-btn" id="searchToggle" aria-label="Search">⌕</button><button class="icon-btn bag-btn"
+        id="cartToggle" aria-label="Shopping bag">Bag <b id="cartCount">0</b></button><a class="admin-link"
+        href="#admin">Admin ↗</a></div>
+  </header>
+  <main id="storefront">
+    <section class="hero" id="home">
+      <div class="hero-image" id="heroImage"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow" id="heroEyebrow">THE NEW SEASON · 2026</p>
+        <h1 id="heroTitle">Quiet luxury.<br><i>Bold presence.</i></h1>
+        <p id="heroSubtitle">Pieces that make every day feel considered.</p><a class="button button-light" id="heroCta"
+          href="#shop">Explore collection <span>↗</span></a>
+      </div>
+      <div class="hero-controls"><button id="heroPrev" aria-label="Previous slide">←</button><span
+          id="heroDots"></span><button id="heroNext" aria-label="Next slide">→</button></div>
+      <div class="hero-index" id="heroIndex">01 / 03</div>
+    </section>
+    <section class="category-section section-wrap" id="categories">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CURATED FOR YOU</p>
+          <h2>Find your <i>expression.</i></h2>
+        </div><a href="#shop" class="text-link">View all categories ↗</a>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+    <section class="editorial-strip">
+      <p>LESS, BUT <i>BETTER.</i></p><span>Thoughtful design · Timeless details · Made to be lived in</span>
+    </section>
+    <section class="section-wrap shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE ZEENAH EDIT</p>
+          <h2>Pieces worth <i>keeping.</i></h2>
+        </div>
+        <div class="shop-tools"><input id="productSearch" class="search-input" placeholder="Search collection…"><select
+            id="sortProducts" aria-label="Sort products">
+            <option value="newest">Newest first</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+          </select></div>
+      </div>
+      <div class="filter-row" id="filterRow"></div>
+      <div class="product-grid" id="productGrid">
+        <div class="empty-state">Loading the collection…</div>
+      </div>
+    </section>
+    <section class="ad-section section-wrap" id="adSection" hidden>
+      <div class="ad-heading">
+        <p class="eyebrow">A NOTE FROM ZEENAH</p><span>PAID PARTNERSHIPS & SPECIAL PICKS</span>
+      </div>
+      <div class="ad-grid" id="adGrid"></div>
+    </section>
+    <section class="story-section" id="story">
+      <div class="story-image"></div>
+      <div class="story-copy">
+        <p class="eyebrow">THE ART OF EVERYDAY</p>
+        <h2>Wear what<br>feels <i>like you.</i></h2>
+        <p>We believe the best pieces don't ask for attention. They earn a place in your everyday — through thoughtful
+          details, beautiful textures and a feeling that lasts beyond a season.</p><a href="#shop"
+          class="text-link">Discover Zeenah ↗</a>
+      </div>
+    </section>
+    <section class="newsletter section-wrap">
+      <p class="eyebrow">A LETTER FROM ZEENAH</p>
+      <h2>Good things, <i>occasionally.</i></h2>
+      <p>New arrivals, thoughtful edits and little surprises. No noise.</p>
+      <form id="newsletterForm"><input type="email" placeholder="Your email address" required><button
+          class="button button-dark">Join the list ↗</button></form>
+    </section>
+  </main>
+  <section id="adminView" class="admin-view" hidden></section>
+
+  <footer class="site-footer" id="footer">
+
+    <a class="brand brand-footer" href="#home">
+      ZEENAH <span>STUDIOS</span>
+    </a>
+
+    <p class="footer-tagline">Luxury, in every detail.</p>
+
+    <p class="footer-description">
+      Thank you for visiting Zeenah Studios. We believe that
+      every detail tells a story. Explore our exclusive collection
+      and discover timeless elegance, premium designs and styles
+      crafted to make every moment special.
+    </p>
+
+    <div class="footer-links">
+      <a href="#shop">Shop</a>
+      <a href="#story">Our Story</a>
+      <a href="#home">Home</a>
+    </div>
+
+    <div class="footer-socials">
+
+      <a href="https://www.instagram.com/zeenah_studio?dmpr=MmxzaWUzcHQ0eTRh" target="_blank" rel="noopener noreferrer"
+        aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a href="https://wa.me/9720944987" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+    </div>
+
+    <small>
+      © <span id="year"></span> Zeenah Studios.
+      All rights reserved.
+    </small>
+
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head">
+      <h3>Your bag <span id="drawerCount">(0)</span></h3><button class="icon-btn" id="closeCart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom">
+      <div class="subtotal"><span>Subtotal</span><b id="cartSubtotal">₹0</b></div>
+      <p>Shipping and taxes calculated at checkout.</p><button class="button button-dark full-width"
+        id="checkoutBtn">Continue to checkout ↗</button>
+    </div>
+  </aside>
+  <dialog id="productDialog" class="modal"><button class="modal-close" data-close="productDialog">×</button>
+    <div id="productDetail"></div>
+  </dialog>
+  <dialog id="checkoutDialog" class="modal checkout-modal"><button class="modal-close"
+      data-close="checkoutDialog">×</button>
+    <div id="checkoutContent"></div>
+  </dialog>
+  <dialog id="searchDialog" class="modal search-modal"><button class="modal-close" data-close="searchDialog">×</button>
+    <p class="eyebrow">FIND YOUR NEXT FAVOURITE</p><input id="globalSearch" class="search-large"
+      placeholder="What are you looking for?">
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "zeenah-studios-static-client",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Vanilla HTML, CSS and JavaScript storefront served by the Express backend",
+  "scripts": {"start": "node -e \"console.log('The static client is served by the server on http://localhost:5000')\""}
+}
