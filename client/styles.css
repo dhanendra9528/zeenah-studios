@@ -245,11 +245,13 @@ button {
 }
 
 .admin-link {
-    font-size: 10px;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-    border-bottom: 1px solid var(--ink);
-    padding-bottom: 4px
+    display: inline-block !important;
+    font-size: 9px;
+    letter-spacing: 0;
+    white-space: nowrap;
+    padding: 6px;
+    border: 1px solid var(--accent);
+    border-radius: 3px;
 }
 
 .menu-toggle {
